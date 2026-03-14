@@ -1,0 +1,204 @@
+
+@import url(https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=Fira+Code:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=Caveat:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap);
+:root {
+  /* Overlay layers */
+  --z-overlay: 400;
+
+  --z-spotlight: 1000; /* Tutorial spotlights/guided help */
+
+  /* System layers */
+  --z-critical: 2000; /* Critical system notifications */
+
+  /* spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-7: 1.75rem;
+  --spacing-8: 2rem;
+  --spacing-9: 2.25rem;
+  --spacing-10: 2.5rem;
+  --spacing-11: 2.75rem;
+  --spacing-12: 3rem;
+  --spacing-13: 3.25rem;
+  --spacing-14: 3.5rem;
+  --spacing-15: 3.75rem;
+  --spacing-16: 4rem;
+  --spacing-17: 4.25rem;
+  --spacing-18: 4.5rem;
+  --spacing-19: 4.75rem;
+  --spacing-20: 5rem;
+}
+
+:root {
+  /* Light Mode Only - "Paper & Ink" Aesthetic */
+  
+  /* Backgrounds: Warm, creamy off-whites */
+  --background: hsl(40 20% 97%); /* Parchment-like */
+  --foreground: hsl(210 15% 20%); /* Soft Charcoal */
+
+  /* Surface: Slightly lighter/cleaner than background for the card effect */
+  --surface: hsl(0 0% 100%);
+  --surface-foreground: hsl(210 15% 20%);
+
+  /* UI Elements */
+  --sidebar: hsl(40 20% 94%);
+  --sidebar-foreground: hsl(210 15% 30%);
+  
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(210 15% 20%);
+  
+  --popup: hsl(210 20% 98%);
+  --popup-foreground: hsl(210 15% 15%);
+
+  /* Primary: Sage Green - Calming, indicates "Go/Play" */
+  --primary: hsl(140 25% 45%);
+  --primary-foreground: hsl(0 0% 100%);
+
+  /* Secondary: Sand/Beige - For secondary buttons or inputs */
+  --secondary: hsl(35 20% 90%);
+  --secondary-foreground: hsl(30 10% 25%);
+
+  /* Accent: Terracotta - Used for the "Highlighter" effect on words */
+  --accent: hsl(25 70% 90%); /* Very light orange for hover background */
+  --accent-foreground: hsl(15 60% 35%); /* Darker orange for text when hovered */
+
+  /* Muted: For placeholders and less important text */
+  --muted: hsl(30 10% 92%);
+  --muted-foreground: hsl(210 10% 50%);
+
+  /* Functional Colors */
+  --success: hsl(140 30% 50%);
+  --success-foreground: hsl(0 0% 100%);
+  
+  --error: hsl(0 60% 60%);
+  --error-foreground: hsl(0 0% 100%);
+  
+  --warning: hsl(40 80% 60%);
+  --warning-foreground: hsl(0 0% 100%);
+  
+  --info: hsl(200 40% 50%);
+  --info-foreground: hsl(0 0% 100%);
+  --info-hover: hsl(200 40% 45%);
+  --info-active: hsl(200 40% 40%);
+
+  --border: hsl(30 10% 85%);
+
+  /* Font Families */
+  /* Lora for the main reading text (Book-like feel) */
+  --font-family-base: 'Lora', serif;
+  /* DM Sans for UI controls (Modern, clean) */
+  --font-family-heading: 'DM Sans', sans-serif;
+  --font-family-monospace: 'Fira Code', monospace;
+  --font-family-cursive: 'Caveat', cursive;
+
+  /* Shadows: Soft, diffused shadows to lift the paper */
+  --shadow: 0 2px 4px -1px hsl(210 10% 20% / 0.05);
+  --shadow-md: 0 8px 20px -4px hsl(210 10% 20% / 0.08);
+  --shadow-lg: 0 12px 30px -6px hsl(210 10% 20% / 0.12);
+  --shadow-focus: 0 0 0 3px hsl(140 25% 45% / 0.2);
+
+  /* Border Radius: Generous and organic */
+  --radius-sm: 8px;
+  --radius: 16px;
+  --radius-md: 20px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Animation */
+  --animation-duration-fast: 150ms;
+  --animation-duration-normal: 300ms;
+  --animation-duration-slow: 500ms;
+
+  /* Chart Colors (Earthy tones) */
+  --chart-color-1: hsl(140 25% 45%); /* Sage */
+  --chart-color-2: hsl(25 60% 55%);  /* Terracotta */
+  --chart-color-3: hsl(45 40% 50%);  /* Mustard */
+  --chart-color-4: hsl(200 30% 50%); /* Slate Blue */
+  --chart-color-5: hsl(340 30% 50%); /* Dusty Rose */
+}
+
+.dark {
+  /* 
+     While the design is optimized for "Paper" (Light) mode for reading, 
+     we provide a "Dark Reader" mode that mimics e-ink night modes.
+  */
+  --background: hsl(210 15% 12%);
+  --foreground: hsl(40 10% 85%);
+
+  --surface: hsl(210 15% 16%);
+  --surface-foreground: hsl(40 10% 85%);
+
+  --sidebar: hsl(210 15% 14%);
+  --sidebar-foreground: hsl(40 10% 70%);
+
+  --card: hsl(210 15% 16%);
+  --card-foreground: hsl(40 10% 85%);
+
+  --popup: hsl(210 15% 20%);
+  --popup-foreground: hsl(40 10% 90%);
+
+  --primary: hsl(140 20% 40%);
+  --primary-foreground: hsl(0 0% 100%);
+
+  --secondary: hsl(210 10% 20%);
+  --secondary-foreground: hsl(40 10% 80%);
+
+  --accent: hsl(210 15% 25%);
+  --accent-foreground: hsl(40 20% 90%);
+
+  --muted: hsl(210 10% 20%);
+  --muted-foreground: hsl(210 10% 60%);
+
+  --border: hsl(210 10% 25%);
+  
+  --shadow: 0 2px 4px -1px hsl(0 0% 0% / 0.3);
+  --shadow-md: 0 8px 20px -4px hsl(0 0% 0% / 0.4);
+  --shadow-lg: 0 12px 30px -6px hsl(0 0% 0% / 0.5);
+}
+@layer base {
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-family-base);
+  }
+
+  * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+  }
+
+
+  button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  th, td {
+    display: table-cell!important;
+  }
+}
+.rbc-month-view {
+  overflow: visible !important;
+}
